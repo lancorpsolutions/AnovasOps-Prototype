@@ -57,7 +57,7 @@ export const faqSections: FaqSection[] = [
       },
       {
         question: "Where is Anovas based?",
-        answer: <p>Little Rock, Arkansas. We work with businesses locally and nationally.</p>,
+        answer: <p>Little Rock, Arkansas. We focus on service businesses in Arkansas and Oklahoma and work with clients across the United States. See our <Link href="/locations/arkansas" className="text-orange font-medium">Arkansas</Link> and <Link href="/locations/oklahoma" className="text-orange font-medium">Oklahoma</Link> pages.</p>,
       },
     ],
   },

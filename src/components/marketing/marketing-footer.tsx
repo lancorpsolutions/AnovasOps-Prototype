@@ -10,6 +10,8 @@ const columns: { title: string; links: [string, string][] }[] = [
       ["/services/anovasos", "AnovasOS"],
       ["/services/autopilot", "Anovas Autopilot"],
       ["/services/ai-agents", "AI Agent Services"],
+      ["/solutions/missed-calls", "Missed-call text-back"],
+      ["/solutions/connect-business-software", "Software integration & AI"],
       ["/services", "All services"],
     ],
   },
@@ -26,6 +28,8 @@ const columns: { title: string; links: [string, string][] }[] = [
     title: "Company",
     links: [
       ["/about", "About"],
+      ["/locations/arkansas", "Arkansas"],
+      ["/locations/oklahoma", "Oklahoma"],
       ["/faq", "FAQ"],
       ["/blog", "Blog"],
       ["/contact", "Contact"],
@@ -44,7 +48,7 @@ export function MarketingFooter() {
           </div>
           <p className="mt-3 max-w-xs text-sm leading-relaxed text-white/55">
             Connected marketing, CRM, automation, and operations systems for local and home service
-            businesses. Based in Little Rock, Arkansas.
+            businesses. Based in Little Rock, Arkansas, serving Arkansas, Oklahoma, and the U.S.
           </p>
           <a href={`mailto:${SUPPORT_EMAIL}`} className="mt-4 inline-block text-sm text-orange-light hover:text-white">
             {SUPPORT_EMAIL}

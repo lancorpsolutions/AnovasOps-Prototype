@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { ToastProvider } from "@/components/ui/toast";
 import { AnalyticsProvider } from "@/components/analytics/analytics-provider";
+import { SITE_URL, organizationJsonLd, jsonLdString } from "@/lib/site/company";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -14,7 +15,7 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://anovasintegratedsystems.com";
+const siteUrl = SITE_URL;
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -60,27 +61,6 @@ export const metadata: Metadata = {
   },
 };
 
-const organizationJsonLd = {
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  name: "Anovas Integrated Systems",
-  legalName: "Anovas Integrated Systems LLC",
-  url: siteUrl,
-  logo: `${siteUrl}/branding/ais-logo-full-transparent.png`,
-  email: "support@anovasintegratedsystems.com",
-  address: {
-    "@type": "PostalAddress",
-    addressLocality: "Little Rock",
-    addressRegion: "AR",
-    addressCountry: "US",
-  },
-  areaServed: "US",
-  sameAs: [],
-  makesOffer: [
-    { "@type": "Offer", itemOffered: { "@type": "SoftwareApplication", name: "AnovasOS" } },
-    { "@type": "Offer", itemOffered: { "@type": "SoftwareApplication", name: "Anovas Autopilot" } },
-  ],
-};
 
 export default function RootLayout({
   children,
@@ -95,7 +75,7 @@ export default function RootLayout({
       <body className="min-h-full bg-background">
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
+          dangerouslySetInnerHTML={{ __html: jsonLdString(organizationJsonLd) }}
         />
         <ToastProvider>{children}</ToastProvider>
         <AnalyticsProvider />

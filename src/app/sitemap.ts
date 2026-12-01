@@ -15,6 +15,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { path: "/services/anovasos", priority: 0.9, changeFrequency: "monthly" },
     { path: "/services/autopilot", priority: 0.9, changeFrequency: "monthly" },
     { path: "/services/ai-agents", priority: 0.7, changeFrequency: "monthly" },
+    { path: "/solutions/missed-calls", priority: 0.8, changeFrequency: "monthly" },
+    { path: "/solutions/connect-business-software", priority: 0.8, changeFrequency: "monthly" },
+    { path: "/locations/arkansas", priority: 0.8, changeFrequency: "monthly" },
+    { path: "/locations/oklahoma", priority: 0.8, changeFrequency: "monthly" },
     ...[
       "brand-identity", "website-design", "seo", "google-my-business", "social-media",
       "content-creation", "graphic-design", "paid-advertising", "business-structure",

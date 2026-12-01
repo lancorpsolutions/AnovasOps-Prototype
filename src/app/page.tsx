@@ -156,7 +156,7 @@ const faqs = [
   {
     question: "Do you only work with businesses in Arkansas?",
     answer:
-      "No. We're based in Little Rock, Arkansas, and work with local and home service businesses across the United States.",
+      "No. We're based in Little Rock, Arkansas. Our focus markets are Arkansas and Oklahoma, and we work with local and home service businesses across the United States.",
   },
 ];
 
