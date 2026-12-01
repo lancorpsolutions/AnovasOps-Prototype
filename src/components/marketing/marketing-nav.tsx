@@ -11,7 +11,7 @@ import { ROUTES } from "@/lib/site/config";
 
 const platforms = [
   { href: "/services/anovasos", label: "AnovasOS", summary: "Business growth platform" },
-  { href: "/services/autopilot", label: "Anovas Autopilot", summary: "Revenue protection system" },
+  { href: "/services/operator", label: "Anovas Operator", summary: "Revenue protection system" },
   { href: "/services/ai-agents", label: "AI Agent Services", summary: "Custom AI workforce for your operation" },
 ];
 

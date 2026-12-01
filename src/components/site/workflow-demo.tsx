@@ -11,8 +11,8 @@ import { cn } from "@/lib/utils";
 const STEPS = [
   { key: "inquiry", label: "Inquiry captured", system: "Website form", icon: Inbox },
   { key: "crm", label: "Lead enters the CRM", system: "Your CRM", icon: UserRound },
-  { key: "followup", label: "Follow-up runs", system: "Anovas Autopilot", icon: MessageSquareText },
-  { key: "booked", label: "Appointment booked", system: "Anovas Autopilot", icon: CalendarCheck2 },
+  { key: "followup", label: "Follow-up runs", system: "Anovas Operator", icon: MessageSquareText },
+  { key: "booked", label: "Appointment booked", system: "Anovas Operator", icon: CalendarCheck2 },
   { key: "report", label: "Shows up in reporting", system: "AnovasOS", icon: BarChart3 },
 ] as const;
 

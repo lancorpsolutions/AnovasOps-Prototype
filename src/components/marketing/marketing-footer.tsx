@@ -8,7 +8,7 @@ const columns: { title: string; links: [string, string][] }[] = [
     title: "Offerings",
     links: [
       ["/services/anovasos", "AnovasOS"],
-      ["/services/autopilot", "Anovas Autopilot"],
+      ["/services/operator", "Anovas Operator"],
       ["/services/ai-agents", "AI Agent Services"],
       ["/solutions/missed-calls", "Missed-call text-back"],
       ["/solutions/connect-business-software", "Software integration & AI"],

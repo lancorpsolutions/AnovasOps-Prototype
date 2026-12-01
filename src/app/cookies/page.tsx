@@ -164,7 +164,7 @@ export default function CookiesPage() {
 
         <Section title="7. Cookies in Our Products">
           <p>
-            Anovas Autopilot and AnovasOS use session cookies and authentication tokens when you
+            Anovas Operator and AnovasOS use session cookies and authentication tokens when you
             access the platform. These are strictly necessary and cannot be disabled without
             preventing access to the platform.
           </p>

@@ -8,7 +8,7 @@ import { MarketingFooter } from "@/components/marketing/marketing-footer";
 export const metadata: Metadata = {
   title: "About Us",
   description:
-    "Anovas Integrated Systems builds AnovasOS and Anovas Autopilot, and runs the growth strategy behind local and home service businesses across the U.S.",
+    "Anovas Integrated Systems builds AnovasOS and Anovas Operator, and runs the growth strategy behind local and home service businesses across the U.S.",
   keywords: ["about Anovas Integrated Systems", "home service business growth company"],
   alternates: { canonical: "/about" },
   openGraph: {
@@ -57,7 +57,7 @@ export default function AboutPage() {
             We&apos;re the team behind the systems that run service businesses.
           </h1>
           <p className="text-white/70 text-sm md:text-base leading-relaxed max-w-2xl mx-auto">
-            Anovas Integrated Systems builds the software, AnovasOS and Anovas Autopilot, and
+            Anovas Integrated Systems builds the software, AnovasOS and Anovas Operator, and
             provides the strategy and implementation work that local and home service businesses
             need to grow, without piecing it together themselves.
           </p>

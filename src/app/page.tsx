@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     absolute: "Anovas Integrated Systems | Connected Business Systems for Service Businesses",
   },
   description:
-    "Connect your marketing, CRM, automation, and operations into one growth system. AnovasOS, Anovas Autopilot, and hands-on implementation for local and home service businesses.",
+    "Connect your marketing, CRM, automation, and operations into one growth system. AnovasOS, Anovas Operator, and hands-on implementation for local and home service businesses.",
   keywords: [
     "business systems for home service businesses",
     "CRM and automation for contractors",
@@ -53,13 +53,13 @@ const problems = [
     icon: PhoneMissed,
     title: "Calls and inquiries go unanswered",
     body: "Your crew is on a job, the phone rings, and the customer calls the next company on the list.",
-    fix: "Anovas Autopilot",
+    fix: "Anovas Operator",
   },
   {
     icon: Hourglass,
     title: "Quotes go cold",
     body: "Estimates go out and nobody follows up until the customer has already booked someone else.",
-    fix: "Anovas Autopilot",
+    fix: "Anovas Operator",
   },
   {
     icon: EyeOff,
@@ -76,10 +76,10 @@ const problems = [
 ];
 
 const workflowSteps = [
-  { title: "Capture", body: "Every call, form, and message is caught, including after hours.", owner: "Website + Autopilot" },
+  { title: "Capture", body: "Every call, form, and message is caught, including after hours.", owner: "Website + Operator" },
   { title: "Record", body: "The lead lands in your CRM once, with its source, so nothing is retyped or duplicated.", owner: "Your CRM" },
-  { title: "Follow up", body: "An automatic reply goes out in seconds, and your team gets a task.", owner: "Autopilot" },
-  { title: "Book", body: "Appointments are confirmed and reminded, and the next step is logged.", owner: "Autopilot" },
+  { title: "Follow up", body: "An automatic reply goes out in seconds, and your team gets a task.", owner: "Operator" },
+  { title: "Book", body: "Appointments are confirmed and reminded, and the next step is logged.", owner: "Operator" },
   { title: "Report", body: "Jobs, crews, invoices, and risks show up in one command center.", owner: "AnovasOS" },
 ];
 
@@ -92,7 +92,7 @@ const process = [
   {
     icon: ClipboardCheck,
     title: "Plan",
-    body: "We map the biggest gap to the right fix: AnovasOS, Autopilot, a service, or a combination. Scope, timeline, and price are agreed up front.",
+    body: "We map the biggest gap to the right fix: AnovasOS, Operator, a service, or a combination. Scope, timeline, and price are agreed up front.",
   },
   {
     icon: Rocket,
@@ -111,7 +111,7 @@ const exampleScopes = [
     title: "After-hours lead capture",
     problem: "Calls after 5 PM go to voicemail and rarely get returned.",
     scope: ["Missed-call text-back on the main line", "Follow-up sequence for unbooked inquiries", "Booking confirmations and reminders"],
-    offering: "Anovas Autopilot",
+    offering: "Anovas Operator",
   },
   {
     title: "One view of jobs and billing",
@@ -136,17 +136,17 @@ const faqs = [
   {
     question: "Is this software or a service?",
     answer:
-      "Both, and we're explicit about which is which. AnovasOS is a software subscription with recurring reviews from our team. Anovas Autopilot is a managed automation service: we build it and run it with you. Implementation and growth services are scoped projects or retainers.",
+      "Both, and we're explicit about which is which. AnovasOS is a software subscription with recurring reviews from our team. Anovas Operator is a managed automation service: we build it and run it with you. Implementation and growth services are scoped projects or retainers.",
   },
   {
     question: "What does it cost?",
     answer:
-      "Pricing is published. Anovas Autopilot starts at $500/month plus a $1,000 setup fee. AnovasOS plans run from $1,000 to $5,000/month. Professional services are priced on each service page. The diagnostic is free.",
+      "Pricing is published. Anovas Operator starts at $500/month plus a $1,000 setup fee. AnovasOS plans run from $1,000 to $5,000/month. Professional services are priced on each service page. The diagnostic is free.",
   },
   {
     question: "How long does setup take?",
     answer:
-      "It depends on scope. Standard Autopilot onboarding runs about two weeks on the Basic plan, and we give you a timeline for any project before it starts.",
+      "It depends on scope. Standard Operator onboarding runs about two weeks on the Basic plan, and we give you a timeline for any project before it starts.",
   },
   {
     question: "What happens after I take the diagnostic?",

@@ -47,7 +47,7 @@ export default function TermsPage() {
 
         <Section title="2. Description of Services">
           <p>
-            <strong>Anovas Autopilot</strong> is an revenue protection system
+            <strong>Anovas Operator</strong> is an revenue protection system
             designed for local service businesses. It delivers five core automations:
             missed-call text-back, lead and quote follow-up, booking and reminder automation,
             invoice and payment nudges, and review generation. Available in Basic, Pro, Elite,
@@ -74,7 +74,7 @@ export default function TermsPage() {
             entity and that you have authority to bind that entity to these Terms.
           </p>
           <p>
-            <strong>3.2 General Eligibility (Anovas Autopilot and All Services).</strong> You
+            <strong>3.2 General Eligibility (Anovas Operator and All Services).</strong> You
             must be at least 18 years of age to use any Anovas service. By using our Services,
             you represent that you are at least 18 years old and have the legal capacity to
             enter into a binding contract.
@@ -110,7 +110,7 @@ export default function TermsPage() {
             applicable service agreement, order form, or pricing page at the time of purchase.
           </p>
           <p>
-            <strong>5.2 Setup Fees.</strong> Certain tiers of Anovas Autopilot and implementation
+            <strong>5.2 Setup Fees.</strong> Certain tiers of Anovas Operator and implementation
             services require a one-time setup fee, payable in full prior to the commencement of
             onboarding.
           </p>

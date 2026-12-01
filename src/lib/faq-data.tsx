@@ -63,17 +63,17 @@ export const faqSections: FaqSection[] = [
   },
   {
     id: "autopilot",
-    title: "Anovas Autopilot",
+    title: "Anovas Operator",
     items: [
       {
-        question: "What is Anovas Autopilot?",
+        question: "What is Anovas Operator?",
         answer: (
           <p>
-            Anovas Autopilot is your revenue protection system: an always-on follow-up engine that
+            Anovas Operator is your revenue protection system: an always-on follow-up engine that
             handles the most time-consuming, revenue-critical tasks in your business automatically,
             around the clock. See full plan details on the{" "}
-            <Link href="/services/autopilot" className="text-orange font-medium">
-              Autopilot page
+            <Link href="/services/operator" className="text-orange font-medium">
+              Operator page
             </Link>
             .
           </p>
@@ -83,7 +83,7 @@ export const faqSections: FaqSection[] = [
         question: "What are the five automations?",
         answer: (
           <>
-            <p>Every Autopilot plan includes all five:</p>
+            <p>Every Operator plan includes all five:</p>
             <ol className="list-decimal pl-5 space-y-1 mt-2">
               <li>
                 <strong>Missed-Call Text-Back</strong>: texts a lead back within seconds of a
@@ -110,12 +110,12 @@ export const faqSections: FaqSection[] = [
         ),
       },
       {
-        question: "What kinds of businesses is Autopilot built for?",
+        question: "What kinds of businesses is Operator built for?",
         answer: (
           <p>
             HVAC, plumbing, electrical, roofing, landscaping, cleaning, painting, and contracting.
             If you run a local service business and you are losing revenue to missed calls, cold
-            quotes, or unpaid invoices, Autopilot was built for you.
+            quotes, or unpaid invoices, Operator was built for you.
           </p>
         ),
       },
@@ -172,7 +172,7 @@ export const faqSections: FaqSection[] = [
         question: "I already have someone who handles my calls. Why do I need this?",
         answer: (
           <p>
-            Autopilot does not replace your team. It covers the gaps they cannot. Missed calls
+            Operator does not replace your team. It covers the gaps they cannot. Missed calls
             after hours, follow-ups that fall through the cracks, invoices that sit unpaid because
             no one chased them. It works around the clock so your people can focus on the work that
             actually needs a human.
@@ -183,7 +183,7 @@ export const faqSections: FaqSection[] = [
         question: "How is this different from just getting a better CRM?",
         answer: (
           <p>
-            A CRM stores data. Autopilot acts on it. It texts back missed calls, follows up on
+            A CRM stores data. Operator acts on it. It texts back missed calls, follows up on
             quotes, sends booking reminders, nudges unpaid invoices, and requests reviews, automatically, without anyone clicking a button. It is the difference between a filing
             cabinet and an employee.
           </p>
@@ -193,7 +193,7 @@ export const faqSections: FaqSection[] = [
         question: "What does it cost compared to hiring someone?",
         answer: (
           <p>
-            A part-time admin runs $2,500–$4,000 a month and clocks out at 5. Autopilot Pro is
+            A part-time admin runs $2,500–$4,000 a month and clocks out at 5. Operator Pro is
             $1,000 a month and runs 24/7. The missed-call text-back alone typically recovers enough
             jobs in the first month to cover the cost.
           </p>
@@ -204,7 +204,7 @@ export const faqSections: FaqSection[] = [
         answer: (
           <p>
             Most of the time, that customer calls the next company on Google. They do not leave a
-            voicemail and wait. Autopilot texts them back within seconds, before they dial someone
+            voicemail and wait. Operator texts them back within seconds, before they dial someone
             else.
           </p>
         ),
@@ -222,16 +222,16 @@ export const faqSections: FaqSection[] = [
             AnovasOS is the business growth platform for local service businesses: one command
             center for your sales pipeline, jobs, scheduling, crews, invoices, automation rules,
             SOPs, and operational risk tracking, with recurring optimization reviews from our team.
-            While Autopilot protects revenue from leads you already have, AnovasOS gives you full
+            While Operator protects revenue from leads you already have, AnovasOS gives you full
             visibility into the operation so nothing stalls between sale and invoice.
           </p>
         ),
       },
       {
-        question: "How is AnovasOS different from Anovas Autopilot?",
+        question: "How is AnovasOS different from Anovas Operator?",
         answer: (
           <p>
-            Autopilot is a managed service that keeps you from losing the leads you already have:
+            Operator is a managed service that keeps you from losing the leads you already have:
             missed calls, cold quotes, no-shows, unpaid invoices. AnovasOS is software for running
             the operation: pipeline, jobs, crews, and billing in one place. You can start with
             either and add the other later.
@@ -269,10 +269,10 @@ export const faqSections: FaqSection[] = [
         ),
       },
       {
-        question: "Can I use Autopilot and AnovasOS together?",
+        question: "Can I use Operator and AnovasOS together?",
         answer: (
           <p>
-            Yes, and that is how most clients eventually run. Autopilot handles operations and
+            Yes, and that is how most clients eventually run. Operator handles operations and
             retention. AnovasOS handles demand generation and visibility. Combined, they cover your
             entire growth operation from one place.
           </p>

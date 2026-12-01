@@ -13,7 +13,7 @@ export const ROUTES = {
   howItWorks: "/#how-it-works",
   contact: "/contact",
   anovasos: "/services/anovasos",
-  autopilot: "/services/autopilot",
+  autopilot: "/services/operator",
   services: "/services",
   guide: "/revenue-leaks-guide",
 } as const;

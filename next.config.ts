@@ -10,6 +10,11 @@ const nextConfig: NextConfig = {
         permanent: false,
       },
       {
+        source: "/services/autopilot",
+        destination: "/services/operator",
+        permanent: true,
+      },
+      {
         source: "/growth-score",
         destination: "/aros-growth-score",
         permanent: true,

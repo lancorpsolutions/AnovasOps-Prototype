@@ -19,7 +19,7 @@ export default function ArkansasPage() {
       intro="Anovas Integrated Systems helps Arkansas contractors and home service businesses capture every lead, follow up automatically, and run jobs, crews, and invoices from one connected system. Anovas is headquartered in Little Rock, Arkansas."
       answer={{
         question: "Who helps Arkansas contractors and service businesses automate their business?",
-        text: "Anovas Integrated Systems works with HVAC, plumbing, electrical, roofing, landscaping, pest control, and other service businesses in Arkansas. We set up missed-call text-back and lead follow-up with Anovas Autopilot, run pipeline, jobs, and invoicing in AnovasOS, build custom AI agents, and connect the software you already use. Anovas is headquartered in Little Rock, Arkansas.",
+        text: "Anovas Integrated Systems works with HVAC, plumbing, electrical, roofing, landscaping, pest control, and other service businesses in Arkansas. We set up missed-call text-back and lead follow-up with Anovas Operator, run pipeline, jobs, and invoicing in AnovasOS, build custom AI agents, and connect the software you already use. Anovas is headquartered in Little Rock, Arkansas.",
       }}
       problems={[
         { title: "Missed calls during busy season", body: "When the weather turns, call volume spikes and calls go to voicemail while crews are on jobs." },
@@ -28,7 +28,7 @@ export default function ArkansasPage() {
         { title: "Too many disconnected tools", body: "CRM, scheduling, invoicing, and marketing tools don't talk to each other, so your team does the hand-offs manually." },
       ]}
       offerings={[
-        { name: "Anovas Autopilot", href: "/services/autopilot", body: "Missed-call text-back, lead and quote follow-up, booking reminders, invoice nudges, and review generation." },
+        { name: "Anovas Operator", href: "/services/operator", body: "Missed-call text-back, lead and quote follow-up, booking reminders, invoice nudges, and review generation." },
         { name: "AnovasOS", href: "/services/anovasos", body: "Pipeline, jobs, scheduling, crews, invoices, and automation rules in one command center." },
         { name: "Software integration and AI", href: "/solutions/connect-business-software", body: "We connect your existing tools and build AI agents for follow-up, reporting, and scheduling." },
       ]}

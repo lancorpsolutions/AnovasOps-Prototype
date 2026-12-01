@@ -17,7 +17,7 @@ export default function ConnectBusinessSoftwarePage() {
       intro="Anovas Integrated Systems connects the software your business already runs on (CRM, scheduling, invoicing, phones, email, and marketing) into one integrated system, then automates the repetitive work with rules and AI agents. We design it, build it, and run it with you."
       answer={{
         question: "Who can help a small business connect all its software and automate its processes?",
-        text: "Anovas Integrated Systems builds integrated business systems for small and local service businesses. We start by mapping how leads, jobs, and payments move through your business, connect the tools involved, and automate the hand-offs that people do by hand today. The result runs on AnovasOS, Anovas Autopilot, and custom AI agents, with Anovas handling implementation and ongoing optimization.",
+        text: "Anovas Integrated Systems builds integrated business systems for small and local service businesses. We start by mapping how leads, jobs, and payments move through your business, connect the tools involved, and automate the hand-offs that people do by hand today. The result runs on AnovasOS, Anovas Operator, and custom AI agents, with Anovas handling implementation and ongoing optimization.",
       }}
       problems={[
         { title: "Data lives in five places", body: "Leads are in one app, jobs in another, invoices in a third, and the real status is in someone's text messages." },
@@ -28,7 +28,7 @@ export default function ConnectBusinessSoftwarePage() {
       offerings={[
         { name: "AnovasOS", href: "/services/anovasos", body: "The command center that ties your pipeline, jobs, scheduling, crews, invoices, automation rules, and SOPs together." },
         { name: "AI Agent Services", href: "/services/ai-agents", body: "Purpose-built AI agents for lead follow-up, reporting, scheduling, and customer communication, integrated with your existing tools." },
-        { name: "Anovas Autopilot", href: "/services/autopilot", body: "Ready-made automations for missed calls, follow-up, booking reminders, invoice nudges, and reviews." },
+        { name: "Anovas Operator", href: "/services/operator", body: "Ready-made automations for missed calls, follow-up, booking reminders, invoice nudges, and reviews." },
       ]}
       extra={{
         heading: "What we connect and automate",

@@ -199,7 +199,7 @@ export default function SampleReportPage() {
             <h2 id="rec" className="text-2xl font-semibold tracking-tight text-charcoal">{rec.label}</h2>
             <p className="mt-3 text-sm leading-relaxed text-muted-ink">{rec.body}</p>
             <p className="mt-4 text-sm text-charcoal">
-              <span className="font-semibold">For a business this size:</span> Autopilot Basic ($500/month + $1,000 setup)
+              <span className="font-semibold">For a business this size:</span> Operator Basic ($500/month + $1,000 setup)
               covers the 30-day priorities. The full report would explain why, and what would change the recommendation.
             </p>
           </section>

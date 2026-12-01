@@ -66,7 +66,7 @@ function OnboardingModal({ onClose }: { onClose: () => void }) {
           </div>
           <h2 className="text-xl font-extrabold text-slate-900 mb-2">You&apos;re on the list.</h2>
           <p className="text-sm text-slate-400 leading-relaxed mb-6">
-            We&apos;ll reach out to <span className="font-semibold text-slate-700">{form.email}</span> within 24 hours to complete your setup. Autopilot will be live before you know it.
+            We&apos;ll reach out to <span className="font-semibold text-slate-700">{form.email}</span> within 24 hours to complete your setup. Operator will be live before you know it.
           </p>
           <button onClick={onClose} className="w-full bg-[#e85d04] hover:bg-[#cf5200] text-white font-bold text-sm py-3 rounded-xl transition-colors">
             Done
@@ -138,7 +138,7 @@ function OnboardingModal({ onClose }: { onClose: () => void }) {
               <>
                 <div>
                   <label className="block text-xs font-semibold text-slate-500 mb-1.5">Phone Number(s) to Monitor</label>
-                  <p className="text-xs text-slate-400 mb-3">These are the numbers Autopilot will watch for missed calls.</p>
+                  <p className="text-xs text-slate-400 mb-3">These are the numbers Operator will watch for missed calls.</p>
                   <div className="space-y-2">
                     {phones.map((ph, i) => (
                       <div key={i} className="flex items-center gap-2">
@@ -236,7 +236,7 @@ export default function AutopilotPage() {
             <span className="text-white text-xs font-black tracking-tighter">AP</span>
           </div>
           <div className="flex items-baseline gap-1.5">
-            <span className="text-[15px] font-bold text-slate-900 tracking-tight">Autopilot</span>
+            <span className="text-[15px] font-bold text-slate-900 tracking-tight">Operator</span>
             <span className="text-xs text-slate-300 font-normal">by Anovas</span>
           </div>
         </div>
@@ -259,13 +259,13 @@ export default function AutopilotPage() {
               Every missed call is a lead waiting to be claimed.
             </h1>
             <p className="text-base text-slate-400 leading-relaxed">
-              Autopilot texts back within seconds, collects the caller&apos;s name, address, and what they need — then logs it so your team can follow up on their schedule.
+              Operator texts back within seconds, collects the caller&apos;s name, address, and what they need — then logs it so your team can follow up on their schedule.
             </p>
             <button
               onClick={() => setModalOpen(true)}
               className="inline-flex items-center gap-2 bg-[#e85d04] hover:bg-[#cf5200] text-white font-semibold text-sm px-5 py-3 rounded-xl transition-colors shadow-sm shadow-orange-200"
             >
-              Activate Autopilot <ArrowUpRight size={14} />
+              Activate Operator <ArrowUpRight size={14} />
             </button>
           </div>
 
@@ -321,7 +321,7 @@ export default function AutopilotPage() {
               <p className="text-[11px] font-bold text-slate-400 uppercase tracking-widest mb-6">How It Works</p>
               <div className="space-y-7">
                 {[
-                  { icon: Phone, title: "Missed call detected", desc: "The moment your phone goes unanswered, Autopilot activates instantly.", color: "bg-red-50 text-red-500" },
+                  { icon: Phone, title: "Missed call detected", desc: "The moment your phone goes unanswered, Operator activates instantly.", color: "bg-red-50 text-red-500" },
                   { icon: MessageSquare, title: "Text sent in seconds", desc: "The caller gets a personal message before they can dial a competitor.", color: "bg-orange-50 text-orange-500" },
                   { icon: UserCheck, title: "Lead logged automatically", desc: "Name, number, address, and their need — ready for your team to act on.", color: "bg-emerald-50 text-emerald-600" },
                 ].map(step => (
@@ -389,7 +389,7 @@ export default function AutopilotPage() {
         <div className="rounded-2xl bg-slate-900 p-8 flex flex-col md:flex-row items-center justify-between gap-6">
           <div>
             <p className="text-xs font-semibold text-orange-400 mb-1.5">Ready to stop missing leads?</p>
-            <h2 className="text-xl font-extrabold text-white tracking-tight">Activate Autopilot for your business.</h2>
+            <h2 className="text-xl font-extrabold text-white tracking-tight">Activate Operator for your business.</h2>
             <p className="text-sm text-slate-400 mt-1.5 max-w-md">Live in under 24 hours. Every missed call captured from day one.</p>
           </div>
           <button
@@ -401,7 +401,7 @@ export default function AutopilotPage() {
         </div>
 
         <footer className="text-center pb-4">
-          <p className="text-xs text-slate-200">Autopilot · Anovas Integrated Systems</p>
+          <p className="text-xs text-slate-200">Operator · Anovas Integrated Systems</p>
         </footer>
 
       </main>

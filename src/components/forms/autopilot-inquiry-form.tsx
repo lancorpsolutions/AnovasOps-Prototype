@@ -107,7 +107,7 @@ export function AutopilotInquiryForm() {
         <p className="text-sm font-bold text-charcoal">Request your free Admin Audit</p>
       </div>
       <p className="text-xs text-gray-500 -mt-2">
-        We&apos;ll map out exactly what&apos;s costing your business — and show you what Autopilot fixes.
+        We&apos;ll map out exactly what&apos;s costing your business — and show you what Operator fixes.
       </p>
 
       <div className="grid sm:grid-cols-2 gap-3">

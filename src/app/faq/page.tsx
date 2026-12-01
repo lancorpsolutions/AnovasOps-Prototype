@@ -9,13 +9,13 @@ import { Button } from "@/components/ui/button";
 export const metadata: Metadata = {
   title: "FAQ",
   description:
-    "Answers to common questions about Anovas Integrated Systems, Anovas Autopilot, AnovasOS, and our AI agent services.",
-  keywords: ["Anovas FAQ", "Anovas Autopilot pricing", "AnovasOS pricing", "AI agents for service businesses"],
+    "Answers to common questions about Anovas Integrated Systems, Anovas Operator, AnovasOS, and our AI agent services.",
+  keywords: ["Anovas FAQ", "Anovas Operator pricing", "AnovasOS pricing", "AI agents for service businesses"],
   alternates: { canonical: "/faq" },
   openGraph: {
     title: "FAQ | Anovas Integrated Systems",
     description:
-      "Answers to common questions about Anovas Integrated Systems, Anovas Autopilot, AnovasOS, and our AI agent services.",
+      "Answers to common questions about Anovas Integrated Systems, Anovas Operator, AnovasOS, and our AI agent services.",
     url: "/faq",
     type: "website",
   },
@@ -38,7 +38,7 @@ export default function FaqPage() {
             Questions, answered.
           </h1>
           <p className="text-white/70 text-sm md:text-base leading-relaxed max-w-xl mx-auto">
-            Everything you need to know about Anovas Integrated Systems, Anovas Autopilot,
+            Everything you need to know about Anovas Integrated Systems, Anovas Operator,
             AnovasOS, and our AI agent services.
           </p>
         </div>

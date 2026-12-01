@@ -1,7 +1,7 @@
 // Offering facts used across the homepage, offering pages, and diagnostic.
 // Every statement here is traceable to the repository: pricing and plan
-// contents (src/lib/plans.ts, /services/autopilot), application modules
-// (src/app/(dashboard)/anovasos/*), and the Autopilot onboarding flow
+// contents (src/lib/plans.ts, /services/operator), application modules
+// (src/app/(dashboard)/anovasos/*), and the Operator onboarding flow
 // (anovas-autopilot/app/page.tsx). Anything not backed by those is left out.
 // See docs/implementation-plan.md, "Decisions taken with a safe default".
 
@@ -53,7 +53,7 @@ export const OFFERINGS: Record<OfferingFacts["key"], OfferingFacts> = {
   },
   autopilot: {
     key: "autopilot",
-    name: "Anovas Autopilot",
+    name: "Anovas Operator",
     tagline: "Revenue protection system",
     type: "Managed automation: setup + monthly",
     summary:
@@ -76,7 +76,7 @@ export const OFFERINGS: Record<OfferingFacts["key"], OfferingFacts> = {
       "We build and configure the automations for you. Standard onboarding runs about two weeks on the Basic plan.",
     support: "Optimization check-ins (bi-weekly on Pro, weekly on Elite) plus email or phone support by tier.",
     pricing: "From $500/month + $1,000 setup (Basic) to custom Enterprise pricing",
-    href: "/services/autopilot",
+    href: "/services/operator",
   },
   services: {
     key: "services",
@@ -84,7 +84,7 @@ export const OFFERINGS: Record<OfferingFacts["key"], OfferingFacts> = {
     tagline: "Strategy, design & implementation",
     type: "Professional services: project or retainer",
     summary:
-      "The team that implements AnovasOS and Autopilot and handles the work around them: websites, local SEO, Google Business Profile, branding, content, ads, and business structure.",
+      "The team that implements AnovasOS and Operator and handles the work around them: websites, local SEO, Google Business Profile, branding, content, ads, and business structure.",
     whoFor: "Businesses that need more of the right leads, a credible web presence, or hands-on help putting systems in place.",
     problem: "The pipeline is too thin or unpredictable, and nobody has time to fix the foundations.",
     included: [

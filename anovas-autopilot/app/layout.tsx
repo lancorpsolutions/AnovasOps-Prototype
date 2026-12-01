@@ -5,7 +5,7 @@ import "./globals.css";
 const geist = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Autopilot — Never Miss a Lead Again",
+  title: "Operator — Never Miss a Lead Again",
   description: "Missed call text-back and lead capture, powered by Anovas Integrated Systems.",
 };
 

@@ -7,7 +7,7 @@ import type { AttributionSnapshot, Touch } from "../analytics/attribution";
 export const LEAD_OFFERS = {
   diagnostic: { label: "Business Systems Diagnostic", followUp: true },
   consultation: { label: "Consultation request", followUp: true },
-  "autopilot-inquiry": { label: "Anovas Autopilot inquiry", followUp: true },
+  "autopilot-inquiry": { label: "Anovas Operator inquiry", followUp: true },
   contact: { label: "Contact form", followUp: true },
   "revenue-leaks-guide": { label: "Revenue Leaks Guide download", followUp: false },
 } as const;

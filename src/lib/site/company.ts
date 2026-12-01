@@ -40,7 +40,7 @@ export const organizationJsonLd = {
   logo: `${SITE_URL}/branding/ais-logo-full-transparent.png`,
   email: COMPANY.email,
   description:
-    "Anovas Integrated Systems builds connected business systems for local and home service businesses: CRM and operations software (AnovasOS), missed-call text-back and follow-up automation (Anovas Autopilot), custom AI agents, software integration, and implementation services. Based in Little Rock, Arkansas, serving Arkansas, Oklahoma, and the United States.",
+    "Anovas Integrated Systems builds connected business systems for local and home service businesses: CRM and operations software (AnovasOS), missed-call text-back and follow-up automation (Anovas Operator), custom AI agents, software integration, and implementation services. Based in Little Rock, Arkansas, serving Arkansas, Oklahoma, and the United States.",
   address: {
     "@type": "PostalAddress",
     addressLocality: COMPANY.city,
@@ -62,7 +62,7 @@ export const organizationJsonLd = {
   ],
   makesOffer: [
     { "@type": "Offer", itemOffered: { "@type": "SoftwareApplication", name: "AnovasOS", url: `${SITE_URL}/services/anovasos` } },
-    { "@type": "Offer", itemOffered: { "@type": "SoftwareApplication", name: "Anovas Autopilot", url: `${SITE_URL}/services/autopilot` } },
+    { "@type": "Offer", itemOffered: { "@type": "SoftwareApplication", name: "Anovas Operator", url: `${SITE_URL}/services/operator` } },
     { "@type": "Offer", itemOffered: { "@type": "Service", name: "AI Agent Services", url: `${SITE_URL}/services/ai-agents` } },
     { "@type": "Offer", itemOffered: { "@type": "Service", name: "Business Software Integration", url: `${SITE_URL}/solutions/connect-business-software` } },
   ],

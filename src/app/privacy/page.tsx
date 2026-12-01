@@ -35,7 +35,7 @@ export default function PrivacyPage() {
             Anovas Integrated Systems LLC respects your privacy and is committed to protecting
             the personal and business information you share with us. This Privacy Policy
             explains how we collect, use, store, share, and protect information when you use our
-            website, products (Anovas Autopilot, AnovasOS), and professional services.
+            website, products (Anovas Operator, AnovasOS), and professional services.
           </p>
           <p>
             By using our Services, you agree to the collection and use of information in
@@ -47,7 +47,7 @@ export default function PrivacyPage() {
           <ul>
             <li>
               <strong>Business clients and their representatives</strong> who use Anovas
-              Autopilot or AnovasOS.
+              Operator or AnovasOS.
             </li>
             <li>
               <strong>Prospective clients</strong> who complete the AROS Growth Score, submit
@@ -55,7 +55,7 @@ export default function PrivacyPage() {
             </li>
             <li>
               <strong>End users</strong> (customers of our clients) whose contact information is
-              processed by Anovas on behalf of our clients as part of Anovas Autopilot
+              processed by Anovas on behalf of our clients as part of Anovas Operator
               automations.
             </li>
           </ul>
@@ -88,7 +88,7 @@ export default function PrivacyPage() {
           </ul>
           <p>
             <strong>3.2 Customer Data Processed on Your Behalf.</strong> As part of Anovas
-            Autopilot, you may provide us with contact information for your customers and leads.
+            Operator, you may provide us with contact information for your customers and leads.
             We process this data solely on your behalf and under your instruction. You are the
             data controller. We are the data processor. You are responsible for ensuring you have
             obtained all legally required consents.
@@ -180,7 +180,7 @@ export default function PrivacyPage() {
               contact.
             </li>
             <li>
-              <strong>Customer data processed on your behalf (Autopilot):</strong> duration of
+              <strong>Customer data processed on your behalf (Operator):</strong> duration of
               service agreement plus twelve (12) months, then deleted or anonymized.
             </li>
             <li>

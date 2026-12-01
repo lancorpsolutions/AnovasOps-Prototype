@@ -24,7 +24,7 @@ import { MarketingFooter } from "@/components/marketing/marketing-footer";
 export const metadata: Metadata = {
   title: "Services | Anovas Integrated Systems",
   description:
-    "AnovasOS, Anovas Autopilot, and a full suite of professional services: brand identity, website design, local SEO, social media management, content creation, paid advertising, and Google My Business management, built for local service businesses.",
+    "AnovasOS, Anovas Operator, and a full suite of professional services: brand identity, website design, local SEO, social media management, content creation, paid advertising, and Google My Business management, built for local service businesses.",
   keywords: [
     "local service business marketing agency",
     "website design for contractors",
@@ -34,13 +34,13 @@ export const metadata: Metadata = {
     "Google My Business management",
     "paid advertising for local service businesses",
     "AnovasOS",
-    "Anovas Autopilot",
+    "Anovas Operator",
   ],
   alternates: { canonical: "/services" },
   openGraph: {
     title: "Services | Anovas Integrated Systems",
     description:
-      "AnovasOS, Anovas Autopilot, and professional services: brand identity, web design, SEO, social media, content, and paid advertising for local service businesses.",
+      "AnovasOS, Anovas Operator, and professional services: brand identity, web design, SEO, social media, content, and paid advertising for local service businesses.",
     url: "/services",
     type: "website",
   },
@@ -63,7 +63,7 @@ const products = [
   },
   {
     icon: Bot,
-    name: "Anovas Autopilot",
+    name: "Anovas Operator",
     tagline: "Revenue Protection System",
     summary:
       "An always-on revenue protection system that catches missed calls, follows up cold leads, sends booking reminders, nudges unpaid invoices, and generates reviews, automatically, around the clock.",
@@ -72,8 +72,8 @@ const products = [
       "Lead and quote follow-up sequences",
       "Booking, invoice, and review automation",
     ],
-    href: "/services/autopilot",
-    cta: "Explore Autopilot",
+    href: "/services/operator",
+    cta: "Explore Operator",
   },
   {
     icon: Cpu,
@@ -168,9 +168,9 @@ const professionalServices = [
 
 const faqs = [
   {
-    question: "Do I need AnovasOS or Autopilot to use your professional services?",
+    question: "Do I need AnovasOS or Operator to use your professional services?",
     answer:
-      "No. Website design, brand identity, local SEO, social media, and all other professional services can be engaged on their own. Many clients start with a website build or an SEO retainer and add AnovasOS or Autopilot as their business grows.",
+      "No. Website design, brand identity, local SEO, social media, and all other professional services can be engaged on their own. Many clients start with a website build or an SEO retainer and add AnovasOS or Operator as their business grows.",
   },
   {
     question: "How are services priced?",
@@ -228,7 +228,7 @@ export default function ServicesPage() {
             Three platforms built for the trades.
           </h2>
           <p className="text-sm text-gray-500 max-w-xl mx-auto">
-            AnovasOS manages your growth. Autopilot protects your revenue. AI Agent Services handles the volume. All three are built exclusively for local service businesses.
+            AnovasOS manages your growth. Operator protects your revenue. AI Agent Services handles the volume. All three are built exclusively for local service businesses.
           </p>
         </div>
         <div className="grid md:grid-cols-3 gap-8">

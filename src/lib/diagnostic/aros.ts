@@ -169,18 +169,18 @@ export const ROUTE_CONTENT: Record<Route, {
   primaryCta: string; learnHref: string;
 }> = {
   "autopilot-r": {
-    label: "Anovas Autopilot",
+    label: "Anovas Operator",
     headline: "Your biggest gap: leads going cold",
-    body: "You're generating interest but losing it before it converts. Slow response times, missed calls, and no follow-up system are the culprit, and every one is a job that went to a competitor. Anovas Autopilot responds to every missed call, follows up on every quote, and nudges every outstanding invoice automatically, so revenue stops leaking while you're heads-down on the job.",
-    primaryCta: "Book an Autopilot walkthrough",
-    learnHref: "/services/autopilot",
+    body: "You're generating interest but losing it before it converts. Slow response times, missed calls, and no follow-up system are the culprit, and every one is a job that went to a competitor. Anovas Operator responds to every missed call, follows up on every quote, and nudges every outstanding invoice automatically, so revenue stops leaking while you're heads-down on the job.",
+    primaryCta: "Book an Operator walkthrough",
+    learnHref: "/services/operator",
   },
   "autopilot-o": {
-    label: "Anovas Autopilot",
+    label: "Anovas Operator",
     headline: "Your biggest gap: the business runs on you",
-    body: "If you step away, things start to slip: scheduling, follow-ups, customer communication. That's not a people problem, it's a systems problem. Anovas Autopilot handles the revenue protection layer that shouldn't require a human: booking confirmations, appointment reminders, post-job review requests, and invoice nudges. Less of the day-to-day in your head, more of it running on its own.",
-    primaryCta: "Book an Autopilot walkthrough",
-    learnHref: "/services/autopilot",
+    body: "If you step away, things start to slip: scheduling, follow-ups, customer communication. That's not a people problem, it's a systems problem. Anovas Operator handles the revenue protection layer that shouldn't require a human: booking confirmations, appointment reminders, post-job review requests, and invoice nudges. Less of the day-to-day in your head, more of it running on its own.",
+    primaryCta: "Book an Operator walkthrough",
+    learnHref: "/services/operator",
   },
   services: {
     label: "Digital Presence Services",

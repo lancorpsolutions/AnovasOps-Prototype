@@ -47,7 +47,7 @@ async function postJson(url: string, payload: unknown) {
   if (!res.ok) throw new Error(`webhook ${res.status}`);
 }
 
-/** Legacy n8n automation for Autopilot/diagnostic inquiries (unchanged payload shape). */
+/** Legacy n8n automation for Operator/diagnostic inquiries (unchanged payload shape). */
 function n8nPayload(lead: LeadInput) {
   return {
     name: lead.name,

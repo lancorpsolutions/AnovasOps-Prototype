@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     template: "%s | Anovas Integrated Systems",
   },
   description:
-    "Anovas Integrated Systems connects marketing, CRM, automation, and operations for HVAC, plumbing, electrical, roofing, landscaping, and other local and home service businesses, through AnovasOS, Anovas Autopilot, and hands-on implementation.",
+    "Anovas Integrated Systems connects marketing, CRM, automation, and operations for HVAC, plumbing, electrical, roofing, landscaping, and other local and home service businesses, through AnovasOS, Anovas Operator, and hands-on implementation.",
   keywords: [
     "home service business software",
     "local service business growth platform",
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     "business formation services",
     "branding and web design for contractors",
     "AnovasOS",
-    "Anovas Autopilot",
+    "Anovas Operator",
     "Anovas Integrated Systems",
   ],
   authors: [{ name: "Anovas Integrated Systems" }],
@@ -48,13 +48,13 @@ export const metadata: Metadata = {
     url: siteUrl,
     title: "Anovas Integrated Systems | Software & Growth Services for Service Businesses",
     description:
-      "AnovasOS, Anovas Autopilot, and a full suite of professional services for local and home service businesses across the U.S.",
+      "AnovasOS, Anovas Operator, and a full suite of professional services for local and home service businesses across the U.S.",
   },
   twitter: {
     card: "summary_large_image",
     title: "Anovas Integrated Systems",
     description:
-      "Software and growth services for local and home service businesses: AnovasOS, Anovas Autopilot, branding, web design, and strategy.",
+      "Software and growth services for local and home service businesses: AnovasOS, Anovas Operator, branding, web design, and strategy.",
   },
   icons: {
     icon: "/branding/anovas-phoenix-icon.png",

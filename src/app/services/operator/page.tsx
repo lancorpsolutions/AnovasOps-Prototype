@@ -18,23 +18,23 @@ import { SectionHeader } from "@/components/site/section";
 import { OFFERINGS } from "@/lib/site/offerings";
 
 export const metadata: Metadata = {
-  title: "Anovas Autopilot: Revenue Protection System for Local Service Businesses",
+  title: "Anovas Operator: Revenue Protection System for Local Service Businesses",
   description:
-    "Anovas Autopilot is a revenue protection system for local service businesses: missed-call text-back, lead follow-up, booking reminders, invoice nudges, and review generation running automatically around the clock.",
+    "Anovas Operator is a revenue protection system for local service businesses: missed-call text-back, lead follow-up, booking reminders, invoice nudges, and review generation running automatically around the clock.",
   keywords: [
-    "Anovas Autopilot",
+    "Anovas Operator",
     "revenue protection system for contractors",
     "missed call text back software",
     "lead follow-up automation for service businesses",
     "review generation software for contractors",
     "invoice reminder automation",
   ],
-  alternates: { canonical: "/services/autopilot" },
+  alternates: { canonical: "/services/operator" },
   openGraph: {
-    title: "Anovas Autopilot: Revenue Protection System for Local Service Businesses",
+    title: "Anovas Operator: Revenue Protection System for Local Service Businesses",
     description:
       "Missed-call text-back, lead and quote follow-up, booking reminders, invoice nudges, and review generation, protecting your revenue around the clock.",
-    url: "/services/autopilot",
+    url: "/services/operator",
     type: "website",
   },
 };
@@ -42,11 +42,11 @@ export const metadata: Metadata = {
 const autopilotJsonLd = {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
-  name: "Anovas Autopilot",
+  name: "Anovas Operator",
   applicationCategory: "BusinessApplication",
   operatingSystem: "Web",
   description:
-    "Anovas Autopilot is a revenue protection system for local service businesses, delivering missed-call text-back, lead and quote follow-up, booking and reminder automation, invoice and payment nudges, and review generation.",
+    "Anovas Operator is a revenue protection system for local service businesses, delivering missed-call text-back, lead and quote follow-up, booking and reminder automation, invoice and payment nudges, and review generation.",
   brand: { "@type": "Organization", name: "Anovas Integrated Systems" },
   offers: [
     { "@type": "Offer", name: "Basic" },
@@ -183,7 +183,7 @@ function TierBullet({ text, inverted = false }: { text: string; inverted?: boole
   );
 }
 
-export default function AutopilotPage() {
+export default function OperatorPage() {
   return (
     <div className="min-h-screen bg-background">
       <MarketingNav />
@@ -199,14 +199,14 @@ export default function AutopilotPage() {
             Your revenue, protected on autopilot.
           </h1>
           <p className="text-white/70 text-sm md:text-base leading-relaxed max-w-2xl mx-auto mb-8">
-            Anovas Autopilot is a revenue protection system for local service businesses, catching
+            Anovas Operator is a revenue protection system for local service businesses, catching
             the missed calls, cold leads, unpaid invoices, and missing reviews that quietly
             cost you revenue when nobody&apos;s watching.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <Button asChild variant="primary" size="lg">
               <a href="#get-started">
-                Get Your Autopilot Setup <ArrowRight size={16} />
+                Get Your Operator Setup <ArrowRight size={16} />
               </a>
             </Button>
             <Button asChild variant="outline" size="lg" className="bg-white/5 border-white/30 text-white hover:bg-white/10">
@@ -231,7 +231,7 @@ export default function AutopilotPage() {
             It runs the parts of the day that don&apos;t need a human.
           </h2>
           <p className="text-sm text-muted-ink max-w-xl mx-auto">
-            Every Autopilot plan includes all five automations. What scales between tiers is capacity, users, and support.
+            Every Operator plan includes all five automations. What scales between tiers is capacity, users, and support.
           </p>
         </div>
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
@@ -310,10 +310,10 @@ export default function AutopilotPage() {
         </div>
       </section>
 
-      {/* Why Autopilot */}
+      {/* Why Operator */}
       <section className="max-w-4xl mx-auto px-6 py-16">
         <div className="rounded-2xl bg-gradient-to-br from-navy to-navy-light text-white p-8 shadow-md">
-          <p className="text-sm font-semibold mb-4 text-white/90">Why businesses run on Autopilot</p>
+          <p className="text-sm font-semibold mb-4 text-white/90">Why businesses run on Operator</p>
           <ul className="space-y-3">
             {[
               "Built for local service businesses, not generic SMB software",

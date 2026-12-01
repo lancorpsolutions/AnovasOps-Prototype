@@ -11,7 +11,7 @@ import { ROUTES, SUPPORT_EMAIL } from "@/lib/site/config";
 export const metadata: Metadata = {
   title: "Book a Consultation",
   description:
-    "Book a consultation with Anovas Integrated Systems to walk through your Business Systems Diagnostic, or talk through AnovasOS, Anovas Autopilot, and implementation services.",
+    "Book a consultation with Anovas Integrated Systems to walk through your Business Systems Diagnostic, or talk through AnovasOS, Anovas Operator, and implementation services.",
   alternates: { canonical: "/book" },
   openGraph: {
     title: "Book a Consultation | Anovas Integrated Systems",
